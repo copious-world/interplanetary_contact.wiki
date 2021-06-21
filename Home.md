@@ -11,19 +11,19 @@ We can make it a little harder for robots to get our contact info and make it ea
 
 The truths is that many of us do want some junk mail. Just not all of it.
 
-Junk email can and new contacts can use an introductions pathway. After that, true contacts can exchange public keys and use them for sending encrypted messages. 
+Junk email can and new contacts can use an introduction pathway. After that, true contacts can exchange public keys and use them for sending encrypted messages. 
 
-Encrypted messages can sit inside IPFS without worry about tampering. The messages we want will be pinned. So, no malicious deletion. The message thrown into our public spools by spammers will not pass our encryption processes. Spamming should be pointless as a result.
+Encrypted messages can sit inside IPFS without worry about tampering. The messages we want will be pinned. So, no malicious deletion. The messages thrown into our public spools by spammers will not pass our encryption processes. Spamming should be pointless as a result.
 
 # Deduplication of Email.
 
-That's a big one. SPAM is produced by robots. And, the same message is sent out millions of times over. With IPFS, SPAM will be sent out just once. But, that will apply to good mail as will, including messages from email marketing campaigns.
+That's a big one. SPAM is produced by robots. And, the same message is sent out millions of times over. With IPFS, SPAM will be sent out just once. But, that will apply to good mail as well, including messages from email marketing campaigns.
 
 Basically, IPFS can be used to quiet down the networks of the world, save energy, and widen bandwidth for all of us.
 
 # Create a data structure building network
 
-We need to create a fan-in for spools for mail to arrive at a spool inside a mail receiver's IPFS node. In a sense, this is a process that build up a data structure that is owned by a particular user.
+We need to create a fan-in for spools for mail to arrive at a spool inside a mail receiver's IPFS node. In a sense, this is a process that builds up a data structure that is owned by a particular user.
 
 This buildup process is the opposite of publication. It is more a bulletin board or blackboard. But, it is partitioned into data structure belonging to particular identities. 
 
